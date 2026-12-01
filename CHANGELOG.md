@@ -1,3 +1,9 @@
+## [2.82.22](https://github.com/donhamiltoniii/dondon-blog/compare/v2.82.21...v2.82.22) (2026-12-01)
+
+### 📝 Content Updates
+
+* **wk47+48:** add summaries ([46317a8](https://github.com/donhamiltoniii/dondon-blog/commit/46317a8ad3b77688a3280c1396e4e58e9d5b7f75))
+
 ## [2.82.21](https://github.com/donhamiltoniii/dondon-blog/compare/v2.82.20...v2.82.21) (2026-11-17)
 
 ### 📝 Content Updates
