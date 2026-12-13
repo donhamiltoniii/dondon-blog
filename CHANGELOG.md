@@ -1,3 +1,9 @@
+## [2.82.24](https://github.com/donhamiltoniii/dondon-blog/compare/v2.82.23...v2.82.24) (2026-12-13)
+
+### 📝 Content Updates
+
+* **food:** add weekly bread ([5621307](https://github.com/donhamiltoniii/dondon-blog/commit/562130780df9bc9010794f81b759763f1bb48bf8))
+
 ## [2.82.23](https://github.com/donhamiltoniii/dondon-blog/compare/v2.82.22...v2.82.23) (2026-12-13)
 
 ### 📝 Content Updates
