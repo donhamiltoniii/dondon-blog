@@ -1,3 +1,9 @@
+## [2.82.23](https://github.com/donhamiltoniii/dondon-blog/compare/v2.82.22...v2.82.23) (2026-12-13)
+
+### 📝 Content Updates
+
+* **w49-summary:** add summary ([226dd09](https://github.com/donhamiltoniii/dondon-blog/commit/226dd09dccfcad5cd5346bbfaa884caa7dbda6db))
+
 ## [2.82.22](https://github.com/donhamiltoniii/dondon-blog/compare/v2.82.21...v2.82.22) (2026-12-01)
 
 ### 📝 Content Updates
