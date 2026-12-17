@@ -1,3 +1,9 @@
+## [2.82.25](https://github.com/donhamiltoniii/dondon-blog/compare/v2.82.24...v2.82.25) (2026-12-17)
+
+### 📝 Content Updates
+
+* **seed:** add martial arts ([7b89560](https://github.com/donhamiltoniii/dondon-blog/commit/7b895603914eb11aaa671f2fa13fb9b51629924d))
+
 ## [2.82.24](https://github.com/donhamiltoniii/dondon-blog/compare/v2.82.23...v2.82.24) (2026-12-13)
 
 ### 📝 Content Updates
