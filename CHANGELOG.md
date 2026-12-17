@@ -1,3 +1,9 @@
+## [2.82.28](https://github.com/donhamiltoniii/dondon-blog/compare/v2.82.27...v2.82.28) (2026-12-17)
+
+### 📝 Content Updates
+
+* **cutting-today:** add Zihan Avenrood Xu link ([abcb820](https://github.com/donhamiltoniii/dondon-blog/commit/abcb8204ccf5c801a9f9416e8b1425f966da2344))
+
 ## [2.82.27](https://github.com/donhamiltoniii/dondon-blog/compare/v2.82.26...v2.82.27) (2026-12-17)
 
 ### 📝 Content Updates
