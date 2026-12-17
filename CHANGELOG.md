@@ -1,3 +1,9 @@
+## [2.82.27](https://github.com/donhamiltoniii/dondon-blog/compare/v2.82.26...v2.82.27) (2026-12-17)
+
+### 📝 Content Updates
+
+* **cutting:** update today ([eea99dd](https://github.com/donhamiltoniii/dondon-blog/commit/eea99dd2f46b2dc8b3f17c17919efe1a1c96d1f8))
+
 ## [2.82.26](https://github.com/donhamiltoniii/dondon-blog/compare/v2.82.25...v2.82.26) (2026-12-17)
 
 ### 📝 Content Updates
