@@ -1,3 +1,9 @@
+## [2.83.2](https://github.com/donhamiltoniii/dondon-blog/compare/v2.83.1...v2.83.2) (2026-12-19)
+
+### 📝 Content Updates
+
+* **cultivatedThoughtz:** healthy holiday treats post ([a18f616](https://github.com/donhamiltoniii/dondon-blog/commit/a18f6166e0b4a04729fd97440f95bdebb915612f))
+
 ## [2.83.1](https://github.com/donhamiltoniii/dondon-blog/compare/v2.83.0...v2.83.1) (2026-12-19)
 
 ### 📝 Content Updates
