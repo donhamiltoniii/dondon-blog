@@ -1,3 +1,9 @@
+## [2.83.0](https://github.com/donhamiltoniii/dondon-blog/compare/v2.82.29...v2.83.0) (2026-12-19)
+
+### 🚀 Features
+
+* **rss:** add cuttings to list ([9d412ae](https://github.com/donhamiltoniii/dondon-blog/commit/9d412ae23af57b18a66288bd1238b28cc27e2b53))
+
 ## [2.82.29](https://github.com/donhamiltoniii/dondon-blog/compare/v2.82.28...v2.82.29) (2026-12-19)
 
 ### 📝 Content Updates
