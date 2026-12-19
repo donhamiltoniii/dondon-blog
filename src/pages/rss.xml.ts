@@ -5,6 +5,7 @@ import sanitize from 'sanitize-html';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../constants';
 import { getAllCodeAssets } from '../utils/code';
 import { getAllCultivatedThoughtz } from '../utils/cultivatedThoughtz';
+import { getAllCuttings } from '../utils/cuttings';
 import { getAllSeedAssets } from '../utils/seeds';
 
 const parser = new MarkdownIt();
@@ -28,6 +29,13 @@ export async function GET(context: APIContext) {
     ...ct.data,
   }));
 
+  const cuttings = await getAllCuttings();
+  const cuttingsFilteredArr = cuttings.map(c => ({
+    link: '/cuttings/' + c.id + '/',
+    content: renderBody(c.body),
+    ...c.data,
+  }));
+
   const seeds = await getAllSeedAssets();
   const seedsFilteredArr = seeds.map(s => ({
     link: `/seeds/${s.id}/`,
@@ -38,6 +46,7 @@ export async function GET(context: APIContext) {
   const items = [
     ...codeAssetsFilteredArr,
     ...cultivatedThoughtzFilteredArr,
+    ...cuttingsFilteredArr,
     ...seedsFilteredArr,
   ].sort((a, b) => {
     const aDate = a.updatedAt ?? a.createdAt;
