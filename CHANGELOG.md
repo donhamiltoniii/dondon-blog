@@ -1,3 +1,9 @@
+## [2.83.1](https://github.com/donhamiltoniii/dondon-blog/compare/v2.83.0...v2.83.1) (2026-12-19)
+
+### 📝 Content Updates
+
+* **food:** turkey lentil taco bowls ([347cb15](https://github.com/donhamiltoniii/dondon-blog/commit/347cb152be1ddce25b13f97f62fab407f647f39f))
+
 ## [2.83.0](https://github.com/donhamiltoniii/dondon-blog/compare/v2.82.29...v2.83.0) (2026-12-19)
 
 ### 🚀 Features
